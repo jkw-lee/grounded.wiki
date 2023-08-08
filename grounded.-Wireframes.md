@@ -9,51 +9,54 @@
    - Background Color: #FFFFFF
 
 ## Sign-up Page
-![Screenshot 2023-08-07 at 7 23 51 PM](https://github.com/CodeJellee/grounded/assets/108435185/da132dd9-d7fd-40d7-a3e3-1e7586c664a4)
+![signup](https://github.com/CodeJellee/grounded/assets/108435185/0710abbc-dd12-4829-9159-9efa52aaac5e)
+
 
 ## Login Page
-![Screenshot 2023-08-07 at 7 23 30 PM](https://github.com/CodeJellee/grounded/assets/108435185/953d4191-d5b5-41fd-b218-ed59b07613b3)
-
+![login](https://github.com/CodeJellee/grounded/assets/108435185/a577e4de-978c-4dbc-bff7-feece220127e)
 
 ## Landing Page
-![Screenshot 2023-08-07 at 7 17 27 PM](https://github.com/CodeJellee/grounded/assets/108435185/a8a4d52d-f837-41a3-a9e7-f25612667c9b)
-
-![Screenshot 2023-08-07 at 7 17 40 PM](https://github.com/CodeJellee/grounded/assets/108435185/4d279af0-4804-490d-ab49-32cb7a5cc462)
-
-![Screenshot 2023-08-07 at 7 17 56 PM](https://github.com/CodeJellee/grounded/assets/108435185/b4e4d224-0434-4895-8644-55b0a7f1f030)
-
-![Screenshot 2023-08-07 at 7 18 06 PM](https://github.com/CodeJellee/grounded/assets/108435185/c9846b6e-8fbe-4646-979f-7417db7136ec)
-
-![Screenshot 2023-08-07 at 7 18 33 PM](https://github.com/CodeJellee/grounded/assets/108435185/a551f5df-d4bd-4050-9bd4-6d79b783b55c)
-
-![Screenshot 2023-08-07 at 7 18 49 PM](https://github.com/CodeJellee/grounded/assets/108435185/67ed5698-dc39-41ee-9c4c-015b0a6526d2)
-
+![landing1](https://github.com/CodeJellee/grounded/assets/108435185/d54c2b57-79bd-4889-bdba-31936ef14958)
+![landing2](https://github.com/CodeJellee/grounded/assets/108435185/c317e730-4f6e-4a85-8a46-7b05fb62d7c6)
+![landing3](https://github.com/CodeJellee/grounded/assets/108435185/85e07f0c-d8db-40f2-813e-26c997bca227)
+![landing4](https://github.com/CodeJellee/grounded/assets/108435185/8bdcf4fa-c1d1-4511-ab3c-cc61c048c499)
+![landing5](https://github.com/CodeJellee/grounded/assets/108435185/abbdebea-9f36-45a1-add5-249f67a1a34a)
+![landing6](https://github.com/CodeJellee/grounded/assets/108435185/f865dbd7-ceac-4459-936d-a4439c99ee52)
 
 ## Product: View All Products
-![Screenshot 2023-08-07 at 7 21 11 PM](https://github.com/CodeJellee/grounded/assets/108435185/27ac61ae-3286-40f8-a025-11c2b06ab39b)
+![view_all_products](https://github.com/CodeJellee/grounded/assets/108435185/1d372221-49f2-4834-99d0-20e510a570cb)
+
 
 ## Product: View Each Product/ Delete Product
-![Screenshot 2023-08-07 at 7 22 13 PM](https://github.com/CodeJellee/grounded/assets/108435185/b58c05ba-616b-4f7a-9633-ce28ebf13cdd)
+![product_single](https://github.com/CodeJellee/grounded/assets/108435185/b025b489-f7f8-4cd6-b563-8a01d37566cb)
+
 
 ## Product: Product: Create New Product
-![Screenshot 2023-08-07 at 7 21 51 PM 2](https://github.com/CodeJellee/grounded/assets/108435185/08a994bd-3dee-47fc-980c-9e7d520c8909)
+![product_create](https://github.com/CodeJellee/grounded/assets/108435185/7bdac579-d2bd-432c-a3c7-e882a7b6bdb5)
+
 
 ## Shopping Cart: View/Edit/Delete Products in Cart
-![Screenshot 2023-08-07 at 7 21 51 PM](https://github.com/CodeJellee/grounded/assets/108435185/7a92be79-43db-4dd4-8e5c-9d71236629b3)
-![Screenshot 2023-08-07 at 7 22 34 PM](https://github.com/CodeJellee/grounded/assets/108435185/97de5020-b8eb-441a-a606-a9c085986ad1)
+![cart_empty](https://github.com/CodeJellee/grounded/assets/108435185/f3b55319-e6d8-4dca-8f5e-8a9f43ab6549)
+![cart_with_item](https://github.com/CodeJellee/grounded/assets/108435185/0cab591e-7e80-4b8b-895e-4440fc39cacf)
+
 
 ## Workshop: Get All Workshops
-![Screenshot 2023-08-07 at 7 21 34 PM](https://github.com/CodeJellee/grounded/assets/108435185/40f27227-2689-4bef-8088-a887e0cd45fc)
+![view_all_workshops](https://github.com/CodeJellee/grounded/assets/108435185/e66b8bee-e42a-4e4e-8a90-fc5a4cad7af1)
+
 
 ## Workshop: Create New Workshop
-![Screenshot 2023-08-07 at 7 22 13 PM 2](https://github.com/CodeJellee/grounded/assets/108435185/12d4fce9-6542-41d5-ad4f-58d4f9cec144)
+![workshop_create](https://github.com/CodeJellee/grounded/assets/108435185/e60a085d-e31f-4f75-844c-503bc1054085)
+
 
 ## Workshop: Read/Delete Workshop (BONUS: Edit)
-![Screenshot 2023-08-07 at 9 33 19 PM](https://github.com/CodeJellee/grounded/assets/108435185/c75a0bd9-194b-4384-a37f-691a73d6b9b8)
+![workshop_single](https://github.com/CodeJellee/grounded/assets/108435185/c96adff3-96e5-4c05-ab5c-77551fdaf00f)
+
 
 ## Articles: Get All/Read/Delete Articles (BONUS: Edit)
-![Screenshot 2023-08-07 at 7 22 13 PM 2 2](https://github.com/CodeJellee/grounded/assets/108435185/23f83251-cec1-4147-8c78-45d953bf597a)
+![article_all](https://github.com/CodeJellee/grounded/assets/108435185/273964c8-678c-4a1b-9d2a-205705a004c9)
+
 
 ## Articles: Create New Article
-![Screenshot 2023-08-07 at 7 22 13 PM 2 3](https://github.com/CodeJellee/grounded/assets/108435185/09dfbaca-0b32-4029-9795-b597a5057638)
+![article_create](https://github.com/CodeJellee/grounded/assets/108435185/6e5bfea5-1c53-479e-9e5c-19a8b90661f1)
+
 
