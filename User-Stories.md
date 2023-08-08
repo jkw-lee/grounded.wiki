@@ -38,37 +38,30 @@
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
 
-## FauxTweets
+## Products
 
-### Create FauxTweets
+### Create Products
 
-* As a logged in user, I want to be able to post new FauxTweets.
-  * When I'm on the `/new-fauxtweet` page:
-    * I can write and submit a new FauxTweet.
-      * So that I can share my thoughts and memes with my friends.
+* As a logged in user, I want to be able to post a new product.
+  * When I'm on the `/new-product` page:
+    * I can write and submit a new product.
+      * So that I can sell my products to any and all users.
 
-### Viewing FauxTweets
+### Viewing Products
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent FauxTweets.
-  * When I'm on the `/fauxtweets` page:
-    * I can view the ten most recently posted FauxTweets.
-      * So that I can read and interact with the thoughts and memes of my friends.
+* As a logged in _or_ logged out user, I want to be able to view all products.
+  * When I'm on the `/` page:
+    * I can view a preview of products being sold.
 
-* As a logged in _or_ logged out user, I want to be able to view a specific FauxTweet and its associated FauxComments and FauxLikes.
-  * When I'm on the `/fauxtweets/:id` page:
-    * I can view the content of the FauxTweet, as well as the associated FauxComments and FauxLikes.
-      * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
+### Updating Products
 
-### Updating FauxTweets
+* As a logged in user, I want to be able to edit my products by clicking an Edit button associated with the product as the users products page.
+  * When I'm on the `/products/:id`, or `/users/:id/user_products` pages:
+    * I can click "Edit" to make permanent changes to products I have posted.
+      * So that I can fix any errors I make in my products.
 
-* As a logged in user, I want to be able to edit my FauxTweets by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Edit" to make permanent changes to FauxTweets I have posted.
-      * So that I can fix any errors I make in my FauxTweets.
+### Deleting Products
 
-### Deleting FauxTweets
-
-* As a logged in user, I want to be able to delete my FauxTweets by clicking a Delete button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Delete" to permanently delete a FauxTweet I have posted.
-      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+* As a logged in user, I want to be able to delete my products by clicking a Delete button associated with the product.
+  * When I'm on the `/products/:id`, or `/users/:id/user_products` pages:
+    * I can click "Delete" to permanently delete a product I have posted.
