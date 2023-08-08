@@ -1,6 +1,6 @@
 # MVP Feature List
 
-grounded. is a website for users to not only buy/sell aesthetically pleasing plants but to also interact with the community by creating/attending workshops and sharing scholarly articles of homeopathic/allopathic approach to calming the body.
+grounded. is a website for users to not only buy/sell aesthetically pleasing plants but to also interact with the community by creating/attending workshops promoting relaxation/emotional wellness and sharing scholarly articles of homeopathic/allopathic approach to calming the body.
 
 ## 1. New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
