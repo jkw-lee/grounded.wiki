@@ -88,6 +88,11 @@
     * I can click "+" or "-" to make permanent changes to quantity of products I have added to my cart.
       * So that I can fix how much of a product I would like to buy.
 
+* As a logged in user, I want to be able to checkout the products in my shopping cart by clicking an "Check Out" button associated with the shopping carts page.
+  * When I'm on the `/shopping_cart pages:
+    * I can click "Check Out" to purchase all the items in my cart and return to an empty shopping cart.
+      * So that I can purchase my items.
+
 ### Deleting Products in Shopping Cart
 
 * As a logged in user, I want to be able to delete my products in my shopping cart by clicking a Delete button associated with the product.
