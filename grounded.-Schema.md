@@ -1,1 +1,1 @@
-<img width="784" alt="Screenshot 2023-08-08 at 1 49 47 AM" src="https://github.com/CodeJellee/grounded/assets/108435185/149f1ab6-ced7-47fe-a8f6-fd037fecbde3">
+<img width="802" alt="updated 2023-8-8" src="https://github.com/CodeJellee/grounded/assets/108435185/bad20e6a-5f94-4258-8457-5eaac3355209">
