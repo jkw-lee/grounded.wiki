@@ -50,7 +50,7 @@
 ### Viewing Products
 
 * As a logged in _or_ logged out user, I want to be able to view all products.
-  * When I'm on the `/` page:
+  * When I'm on the `/products` page:
     * I can view a preview of products being sold.
 
 ### Updating Products
@@ -65,3 +65,31 @@
 * As a logged in user, I want to be able to delete my products by clicking a Delete button associated with the product.
   * When I'm on the `/products/:id`, or `/users/:id/user_products` pages:
     * I can click "Delete" to permanently delete a product I have posted.
+
+## Shopping Cart
+
+### Add Products To Shopping Cart
+
+* As a logged in user, I want to be able to add a new product to the shopping cart.
+  * When I'm on the `/products` page:
+    * I can add to cart a new product.
+      * So that I can purchase the products.
+
+### Viewing Shopping Cart
+
+* As a logged in user, I want to be able to view all products in my shopping cart.
+  * When I'm on the `/shopping_cart` page:
+    * I can view a preview of products being purchased.
+
+### Updating Shopping Cart
+
+* As a logged in user, I want to be able to edit my products quantity in my shopping cart by clicking an "+" or "-" button associated with the product within the shopping carts page.
+  * When I'm on the `/shopping_cart pages:
+    * I can click "+" or "-" to make permanent changes to quantity of products I have added to my cart.
+      * So that I can fix how much of a product I would like to buy.
+
+### Deleting Products in Shopping Cart
+
+* As a logged in user, I want to be able to delete my products in my shopping cart by clicking a Delete button associated with the product.
+  * When I'm on the `/shopping_cart` pages:
+    * I can click "Delete" to permanently delete a product I have added to my cart.
