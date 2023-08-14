@@ -4,7 +4,7 @@
 - Font Family: Font Awesome 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, 'sans-serif'
 - Buttons
    - Font Color: #262626
-   - Background Color: #FEF9F1
+   - Background Color: #FEF9F0
 - Login/Sign Up Form
    - Background Color: #FFFFFF
 
