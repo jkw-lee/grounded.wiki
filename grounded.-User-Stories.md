@@ -98,3 +98,21 @@
 * As a logged in user, I want to be able to delete my products in my shopping cart by clicking a Delete button associated with the product.
   * When I'm on the `/shopping_cart` pages:
     * I can click "Delete" to permanently delete a product I have added to my cart.
+
+### Viewing Articles
+
+* As a logged in user, I want to be able to view all articles available.
+  * When I'm on the `/articles` page:
+    * I can view a preview of all articles.
+
+### Updating Articles
+
+* As a logged in user, I want to be able to edit my articles within the articles link by clicking an "edit articles" button on the top left hand corner.
+  * When I'm on the `/articles/current` page:
+    * I can click "edit" to make permanent changes to all aspects of the article.
+
+### Deleting Articles
+
+* As a logged in user, I want to be able to delete articles that I have uploaded by clicking a Delete button associated with the article after clicking the 'edit article' button.
+  * When I'm on the `/articles/current` pages:
+    * I can click "Delete" to permanently delete a article I have uploaded.
