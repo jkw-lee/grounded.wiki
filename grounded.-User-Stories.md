@@ -99,6 +99,8 @@
   * When I'm on the `/shopping_cart` pages:
     * I can click "Delete" to permanently delete a product I have added to my cart.
 
+## Articles
+
 ### Viewing Articles
 
 * As a logged in user, I want to be able to view all articles available.
