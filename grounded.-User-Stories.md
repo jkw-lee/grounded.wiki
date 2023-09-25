@@ -101,6 +101,13 @@
 
 ## Articles
 
+### Create Articles
+
+* As a logged in user, I want to be able to post a new article.
+  * When I'm on the `/articles/current` page:
+    * I can write and submit a new product by clicking on the 'list another article to share' link.
+      * So that I allow any and all users to read the shared article.
+
 ### Viewing Articles
 
 * As a logged in user, I want to be able to view all articles available.
